@@ -1,0 +1,16 @@
+# Test artifacts
+test_report.html
+run_tests.py
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Agent/IDE config
+.aris/
+.claude/
+.omc/
+.sixth/
+.agents/
+CLAUDE.md
